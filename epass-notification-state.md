@@ -1,6 +1,6 @@
 # Telangana ePASS Notification State
 
-Last updated: 2026-11-30 04:49:58 IST
+Last updated: 2026-12-01 13:25:07 IST
 
 ```json
 {
@@ -8,7 +8,7 @@ Last updated: 2026-11-30 04:49:58 IST
     "bank_remitted_date_present": false,
     "explicit_103000_shown": false,
     "last_observed_total_or_summed_sanctioned_amount": 0.0,
-    "last_successful_check": "2026-11-30T04:49:23.730022+05:30",
+    "last_successful_check": "2026-12-01T13:24:36.586773+05:30",
     "reported_conditions": [
       "103000_released",
       "above_35000"
@@ -18,21 +18,21 @@ Last updated: 2026-11-30 04:49:58 IST
     "bank_remitted_date_present": false,
     "explicit_103000_shown": false,
     "last_observed_total_or_summed_sanctioned_amount": 0.0,
-    "last_successful_check": "2026-11-30T04:49:34.982666+05:30",
+    "last_successful_check": "2026-12-01T13:24:47.574870+05:30",
     "reported_conditions": []
   },
   "202311856079|2023-24": {
     "bank_remitted_date_present": false,
     "explicit_103000_shown": false,
     "last_observed_total_or_summed_sanctioned_amount": 0.0,
-    "last_successful_check": "2026-11-30T04:49:50.215856+05:30",
+    "last_successful_check": "2026-12-01T13:24:56.329165+05:30",
     "reported_conditions": []
   },
   "202411856079|2024-25": {
     "bank_remitted_date_present": false,
     "explicit_103000_shown": false,
     "last_observed_total_or_summed_sanctioned_amount": 0.0,
-    "last_successful_check": "2026-11-30T04:49:58.033045+05:30",
+    "last_successful_check": "2026-12-01T13:25:07.474407+05:30",
     "reported_conditions": []
   }
 }
